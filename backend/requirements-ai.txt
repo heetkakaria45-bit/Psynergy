@@ -1,0 +1,1 @@
+# AI, NLP, LLM, and RAG dependencies (owned by Atharva)
