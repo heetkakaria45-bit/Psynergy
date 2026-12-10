@@ -1,1 +1,2 @@
-# Behavioural and personalisation intelligence dependencies (owned by Vedant)
+numpy>=1.26.0
+tzdata>=2024.1
