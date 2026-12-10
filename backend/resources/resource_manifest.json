@@ -1,0 +1,39 @@
+{
+  "manifest_version": "1.0",
+  "last_verified": "2026-12-10",
+  "knowledge_base_file": "knowledge_base.json",
+  "intervention_catalogue_file": "intervention_catalogue.json",
+  "total_knowledge_resources": 17,
+  "verified_knowledge_resources": 17,
+  "total_interventions": 12,
+  "publishers": [
+    "NHS (UK)",
+    "NHS (UK) Every Mind Matters",
+    "World Health Organization (WHO)",
+    "National Institute of Mental Health (NIMH)",
+    "MedlinePlus (U.S. National Library of Medicine)"
+  ],
+  "topic_coverage": [
+    "general_stress_management",
+    "academic_stress",
+    "everyday_anxiety",
+    "emotional_wellbeing",
+    "healthy_routines",
+    "grounding_techniques",
+    "relaxation",
+    "breathing_activities",
+    "reflective_journaling",
+    "sleep_hygiene",
+    "restorative_breaks",
+    "social_support",
+    "managing_overwhelming_feelings",
+    "general_psychological_wellness",
+    "when_to_seek_professional_help"
+  ],
+  "verification_notes": "All source URLs and educational topic summaries were checked via live search on 2026-12-10. Entries contain concise original educational summaries rather than copied copyrighted publications.",
+  "known_limitations": [
+    "Retrieval uses lexical TF-IDF vectorisation and cosine similarity rather than neural dense embeddings.",
+    "Resources provide general psychoeducational wellness information and are not clinical treatment protocols.",
+    "Crisis-support guidance is regionally bounded and encourages contacting local emergency or verified helpline directories."
+  ]
+}

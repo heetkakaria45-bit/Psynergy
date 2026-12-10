@@ -1,0 +1,186 @@
+[
+  {
+    "id": "box_breathing_4444",
+    "title": "4-4-4-4 Box Breathing",
+    "category": "stress_management",
+    "description": "Guided four-count breathing cycle to slow your heart rate and reduce acute tension.",
+    "duration_minutes": 3,
+    "instructions": [
+      "Sit comfortably with your shoulders relaxed and feet flat on the floor.",
+      "Inhale gently through your nose for a steady count of 4 seconds.",
+      "Hold the breath softly without straining for 4 seconds.",
+      "Exhale slowly through your mouth for 4 seconds, then rest for 4 seconds before repeating 4 to 6 cycles."
+    ],
+    "source_url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/",
+    "tags": ["breathing", "acute_stress", "anxiety", "overwhelmed", "academic_stress", "work_stress"],
+    "target_emotions": ["stressed", "anxious", "overwhelmed", "frustrated", "angry"]
+  },
+  {
+    "id": "mindful_belly_breathing",
+    "title": "NHS 1-to-5 Gentle Belly Breathing",
+    "category": "breathing_activities",
+    "description": "Slow diaphragmatic breathing using a steady 1-to-5 inhale and exhale rhythm.",
+    "duration_minutes": 5,
+    "instructions": [
+      "Sit or lie comfortably and loosen any tight clothing around your waist or neck.",
+      "Place one hand lightly on your chest and the other on your belly.",
+      "Breathe in gently through your nose while counting steadily from 1 to 5, letting your belly rise.",
+      "Breathe out softly through your mouth while counting steadily from 1 to 5 for 5 minutes."
+    ],
+    "source_url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/",
+    "tags": ["breathing", "relaxation", "sleep_concern", "anxiety", "calm"],
+    "target_emotions": ["anxious", "stressed", "overwhelmed", "uncertain"]
+  },
+  {
+    "id": "grounding_54321",
+    "title": "5-4-3-2-1 Sensory Grounding",
+    "category": "grounding",
+    "description": "Present-moment sensory anchor to step back from racing thoughts or overwhelm.",
+    "duration_minutes": 4,
+    "instructions": [
+      "Take one slow breath and press both feet gently into the floor.",
+      "Notice 5 things you can see around you right now.",
+      "Notice 4 things you can physically feel (such as the chair, your sleeves, or cool air).",
+      "Notice 3 things you can hear, 2 things you can smell, and 1 thing you can taste or one kind thought."
+    ],
+    "source_url": "https://www.who.int/publications/i/item/9789240003927",
+    "tags": ["grounding", "overwhelmed", "anxious", "panic", "mixed"],
+    "target_emotions": ["overwhelmed", "anxious", "stressed", "uncertain", "mixed"]
+  },
+  {
+    "id": "who_unhooking_pause",
+    "title": "WHO Thought-Unhooking Pause",
+    "category": "relaxation",
+    "description": "Brief Acceptance and Commitment inspired exercise to create space from stressful thoughts.",
+    "duration_minutes": 4,
+    "instructions": [
+      "Pause and notice the stressful thought or feeling showing up right now.",
+      "Silently label it: 'I notice I am having the thought that...' instead of treating it as a command.",
+      "Take two slow breaths while noticing your feet on the ground and your surroundings.",
+      "Choose one small, kind, values-aligned step you can take in the next 10 minutes."
+    ],
+    "source_url": "https://www.who.int/publications/i/item/9789240003927",
+    "tags": ["unhooking", "mindfulness", "overwhelmed", "sad", "frustrated"],
+    "target_emotions": ["overwhelmed", "sad", "frustrated", "anxious", "mixed"]
+  },
+  {
+    "id": "reflective_worry_journaling",
+    "title": "Structured Worry & Clarity Journaling",
+    "category": "journaling",
+    "description": "Three-prompt writing exercise to untangle racing thoughts and separate actionable steps.",
+    "duration_minutes": 7,
+    "instructions": [
+      "Write down the main worry or situation weighing on your mind in two or three plain sentences.",
+      "Divide a page into two short columns: 'What I can influence today' and 'What is outside my control right now'.",
+      "Pick one realistic micro-action from the first column and give yourself permission to set the rest aside for now."
+    ],
+    "source_url": "https://www.nimh.nih.gov/health/publications/so-stressed-out-fact-sheet",
+    "tags": ["journaling", "reflective", "academic_stress", "work_stress", "overwhelmed"],
+    "target_emotions": ["stressed", "overwhelmed", "anxious", "frustrated", "uncertain"]
+  },
+  {
+    "id": "gratitude_three_anchors",
+    "title": "Three Grounded Gratitude Anchors",
+    "category": "journaling",
+    "description": "Gentle reflection noting three specific ordinary moments or supports you appreciate today.",
+    "duration_minutes": 5,
+    "instructions": [
+      "Take a quiet minute with paper or your journal without forcing forced positivity.",
+      "Note one small thing that went okay today, one person or resource you appreciate, and one personal effort you made.",
+      "Acknowledge your effort kindly before moving into the rest of your day or evening."
+    ],
+    "source_url": "https://www.nimh.nih.gov/health/topics/caring-for-your-mental-health",
+    "tags": ["gratitude", "journaling", "positive", "hopeful", "sad", "lonely"],
+    "target_emotions": ["sad", "lonely", "calm", "hopeful", "happy", "neutral"]
+  },
+  {
+    "id": "study_sprint_micro_plan",
+    "title": "20-Minute Single-Task Study Reset",
+    "category": "stress_management",
+    "description": "Break overwhelming academic or work tasks into one focused 20-minute block followed by a rest.",
+    "duration_minutes": 10,
+    "instructions": [
+      "Write down all pending deadlines on paper so your mind does not have to hold them all at once.",
+      "Select just one smallest concrete starting sub-task (e.g., outline one section or review five pages).",
+      "Work gently on only that piece for 20 minutes, then stand up for a 5-minute screen-free break."
+    ],
+    "source_url": "https://www.nimh.nih.gov/health/publications/so-stressed-out-fact-sheet",
+    "tags": ["academic_stress", "work_stress", "routine", "overwhelmed", "focus"],
+    "target_emotions": ["stressed", "overwhelmed", "anxious", "frustrated"]
+  },
+  {
+    "id": "sleep_wind_down_routine",
+    "title": "Screen-Free Evening Wind-Down",
+    "category": "sleep_hygiene",
+    "description": "Gentle 15-minute pre-sleep transition to lower stimulation and prepare for rest.",
+    "duration_minutes": 15,
+    "instructions": [
+      "Dim bright overhead lights and place your phone face down away from your pillow 30 minutes before bed.",
+      "Jot down tomorrow's top two reminders on paper so your mind can stop rehearsing them.",
+      "Spend 5 minutes doing slow breathing, light stretching, or quiet reading in a cool, dark room."
+    ],
+    "source_url": "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster/",
+    "tags": ["sleep_concern", "sleep_hygiene", "routine", "evening", "fatigue"],
+    "target_emotions": ["stressed", "anxious", "overwhelmed", "sad", "neutral"]
+  },
+  {
+    "id": "restorative_screen_break",
+    "title": "5-Minute Restorative Body Break",
+    "category": "restorative_breaks",
+    "description": "Brief screen-free movement and posture reset to relieve physical tension and mental fatigue.",
+    "duration_minutes": 5,
+    "instructions": [
+      "Step away from your desk or screen and roll your shoulders back gently three times.",
+      "Drink a glass of water and look out a window at something far away to rest your eyes.",
+      "Take three unhurried breaths before deciding your next single priority."
+    ],
+    "source_url": "https://www.nhs.uk/every-mind-matters/mental-health-issues/stress/",
+    "tags": ["restorative_breaks", "work_stress", "academic_stress", "fatigue", "routine"],
+    "target_emotions": ["stressed", "frustrated", "overwhelmed", "neutral", "calm"]
+  },
+  {
+    "id": "progressive_shoulder_release",
+    "title": "Gentle Muscle Tension Release",
+    "category": "relaxation",
+    "description": "Light tension-and-release sequence for jaw, shoulders, and hands when carrying stress.",
+    "duration_minutes": 6,
+    "instructions": [
+      "Sit upright and softly unclench your jaw while letting your tongue rest comfortably.",
+      "Raise your shoulders slightly toward your ears for 4 seconds, then let them drop completely as you exhale.",
+      "Gently clench and release your hands twice, noticing the contrast between tension and warmth."
+    ],
+    "source_url": "https://medlineplus.gov/stress.html",
+    "tags": ["relaxation", "physical_tension", "stress_management", "anger", "anxiety"],
+    "target_emotions": ["stressed", "anxious", "angry", "frustrated", "overwhelmed"]
+  },
+  {
+    "id": "social_connection_step",
+    "title": "Low-Pressure Supportive Check-In",
+    "category": "social_support",
+    "description": "Reach out with a brief, low-pressure message or short call to a trusted person.",
+    "duration_minutes": 5,
+    "instructions": [
+      "Think of one friend, family member, or classmate you feel comfortable around.",
+      "Send a simple honest note such as 'Hey, today felt heavy—free for a quick chat or walk later?'",
+      "Remember you do not need to explain everything at once; small connection helps counter isolation."
+    ],
+    "source_url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/five-steps-to-mental-wellbeing/",
+    "tags": ["social_support", "lonely", "sad", "relationship_concern", "wellbeing"],
+    "target_emotions": ["lonely", "sad", "overwhelmed", "hopeful"]
+  },
+  {
+    "id": "mindful_walk_reset",
+    "title": "10-Minute Mindful Movement Walk",
+    "category": "healthy_routines",
+    "description": "Short outdoor or hallway walk focused on physical rhythm rather than problem-solving.",
+    "duration_minutes": 10,
+    "instructions": [
+      "Leave notifications silenced for 10 minutes and walk at a natural, unhurried pace.",
+      "Notice the rhythm of your footsteps and the temperature of the air on your face.",
+      "Let distracting thoughts pass by without debating them until your walk ends."
+    ],
+    "source_url": "https://www.nhs.uk/mental-health/self-help/tips-and-support/mindfulness/",
+    "tags": ["mindfulness", "exercise", "routine", "general_wellbeing", "mood_lift"],
+    "target_emotions": ["sad", "stressed", "frustrated", "angry", "calm", "hopeful", "happy"]
+  }
+]
